@@ -14,6 +14,14 @@ Part of a collection of independent quantitative finance research tools that can
 - Zero and historical mean baselines
 - RMSE, MAE, sign accuracy and baseline-relative R²
 
+## Experiment snapshot
+
+![Walk-forward forecast error](results/figure.png)
+
+All candidates and baselines are shown, regardless of relative performance. The inputs are simulated and cannot establish market predictability.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
