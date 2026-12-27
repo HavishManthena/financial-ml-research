@@ -1,0 +1,11 @@
+unittest.case.FunctionTestCase (test_invalid) ... ok
+unittest.case.FunctionTestCase (test_no_future_features) ... ok
+unittest.case.FunctionTestCase (test_nonoverlapping) ... ok
+unittest.case.FunctionTestCase (test_pipeline) ... ok
+unittest.case.FunctionTestCase (test_purge) ... ok
+unittest.case.FunctionTestCase (test_target) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.307s
+
+OK

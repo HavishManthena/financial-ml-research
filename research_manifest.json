@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "financial-ml-research",
+  "module": "learning",
+  "version": "0.1.0",
+  "purpose": "Evaluate whether predictive models beat simple time-series baselines under chronological validation.",
+  "capabilities": [
+    "Causal lagged return and rolling-volatility features",
+    "Forward-return labels and purged expanding windows",
+    "Ridge, random forest and gradient boosting",
+    "Zero and historical mean baselines",
+    "RMSE, MAE, sign accuracy and baseline-relative R\u00b2"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": "date, one or more adjusted close columns; first column is evaluated",
+  "data_status": "synthetic or hypothetical demo; no verified live data",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}
